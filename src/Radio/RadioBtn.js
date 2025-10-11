@@ -24,8 +24,8 @@ const Radio = () => {
             </nav>
 
             <div class="bg-info p-5">
-                <h1 class="bg-success">Radio Button Form</h1>
-                <h4 class="text-danger pt-3">Choose one from below</h4>
+                <h1 class="text-danger">Radio Button Form</h1>
+                <h4 class="pt-3">Choose one from below</h4>
                 <div class="pt-3">
                     <input class="ms-3" type="radio" id="female" name="gender" value="female" />
                     <strong><label for="Female">Female</label></strong>

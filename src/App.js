@@ -8,6 +8,7 @@ import Radio from './Radio/RadioBtn';
 import Nav from './NavBar/nav';
 import Demo from './Demo/Demo';
 import Counter from './Counter/Count';
+import Color from './Component/Color';
 
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
           <Route path="/nav" element={<Nav/>}/>
           <Route path='/Demo' element={<Demo/>}/>
           <Route path='/count' element={<Counter/>}/>
+          <Route path='/color' element={<Color/>}/>
 
         </Routes>
 

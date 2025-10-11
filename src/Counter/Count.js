@@ -10,12 +10,6 @@ const Counter = () => {
     const increment = () => {
         setCount(count + 1);
         
-
-        // if (count % 2 === 0) {
-        //     return "Number is even";
-        // } else {
-        //     return "Number is odd";
-        // }
     };
 
     const decrement = () => {
