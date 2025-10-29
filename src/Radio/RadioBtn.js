@@ -5,7 +5,7 @@ import bootstrap from 'bootstrap/dist/css/bootstrap.min.css';
 const Radio = () => {
     return (
         <div>
-            <nav class="navbar navbar-expand-sm bg-dark">
+            <nav class="navbar navbar-expand-sm bg-dark p-3">
                 <div class="container-fluid">
 
                     <ul class="navbar-nav">
@@ -24,6 +24,7 @@ const Radio = () => {
             </nav>
 
             <div class="bg-info p-5">
+                
                 <h1 class="text-danger">Radio Button Form</h1>
                 <h4 class="pt-3">Choose one from below</h4>
                 <div class="pt-3">
@@ -34,7 +35,9 @@ const Radio = () => {
                     <input class="ms-4" type="radio" id="Other" name="gender" value="other" />
                     <strong><label for="Other">Other</label></strong>
                 </div>
+               
             </div>
+            
         </div>
     )
 }
